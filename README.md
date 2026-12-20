@@ -1,4 +1,7 @@
 <h1 align="center">Md Ehteshamul Haque</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2700&pause=1400&color=8B74E8&center=true&vCenter=true&width=520&height=46&lines=I+build+web+and+desktop+apps.;I+map+routes+around+blocked+roads.;I+turn+screen+colors+into+RGB+light." alt="I build web and desktop apps, map routes around blocked roads and turn screen colors into RGB light.">
+</p>
 <p align="center"><strong>Software developer · Computer Science and Engineering student</strong></p>
 <p align="center"><a href="https://github.com/Ehtesham-27/portfolio">Portfolio source</a> &nbsp; · &nbsp; <a href="https://github.com/Ehtesham-27/portfolio/blob/main/Resume.pdf">Résumé</a> &nbsp; · &nbsp; <a href="https://github.com/Ehtesham-27?tab=repositories">Repositories</a></p>
 
@@ -23,3 +26,8 @@ I build web and desktop apps that adapt to changing conditions, from a study pla
   <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ehtesham-27&theme=tokyonight" alt="GitHub statistics">
   <img width="52%" src="https://streak-stats.demolab.com?user=Ehtesham-27&theme=tokyonight&hide_border=true" alt="Total contributions, current streak and longest streak">
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ehtesham-27/Ehtesham-27/refs/heads/main/assets/snake-dark.svg">
+  <img width="100%" alt="Animated snake following my GitHub contributions" src="https://raw.githubusercontent.com/Ehtesham-27/Ehtesham-27/refs/heads/main/assets/snake.svg">
+</picture>
