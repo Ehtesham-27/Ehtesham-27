@@ -1,41 +1,25 @@
-# Md Ehteshamul Haque
+<h1 align="center">Md Ehteshamul Haque</h1>
+<p align="center"><strong>Software developer · Computer Science and Engineering student</strong></p>
+<p align="center"><a href="https://github.com/Ehtesham-27/portfolio">Portfolio source</a> &nbsp; · &nbsp; <a href="https://github.com/Ehtesham-27/portfolio/blob/main/Resume.pdf">Résumé</a> &nbsp; · &nbsp; <a href="https://github.com/Ehtesham-27?tab=repositories">Repositories</a></p>
 
-**Computer Science and Engineering student · Software developer**
-
-I build web and desktop applications. I’m especially interested in how software responds to change, whether that means adjusting a study plan when someone falls behind, finding a route around a blocked road, or matching keyboard lighting to the colors on a screen.
-
-[View my portfolio source](https://github.com/Ehtesham-27/portfolio) · [Read my résumé](https://github.com/Ehtesham-27/portfolio/blob/main/Resume.pdf)
-
-## Featured projects
-
-### [DSA Quest](https://github.com/Ehtesham-27/DSA-QUEST)
-
-A coding practice platform that turns a catalog of 403 problems into daily missions. Learners can adjust their roadmap to match their pace or challenge another player in a one-on-one coding battle.
-
-`React` `TypeScript` `Spring Boot` `MySQL`
-
-### [ResQnet Map Engine](https://github.com/Ehtesham-27/ResQnet-Map---Engine)
-
-A standalone prototype for testing emergency routing. It plots routes along real streets and lets me test how road closures affect the path to a destination.
-
-`React` `TypeScript` `MapLibre GL JS` `OSRM` `GeoJSON`
-
-### [SyncRGB Ambient Light](https://github.com/Ehtesham-27/SyncRGB-Ambient-Light)
-
-A Windows app that matches ASUS TUF keyboard lighting to on-screen colors or music. Its color sampler filters out dark borders so they don’t overwhelm the colors in a scene.
-
-`Electron` `React` `Python` `Flask` `NumPy` `DXcam`
-
-### [Personal Portfolio](https://github.com/Ehtesham-27/portfolio)
-
-My personal website brings my projects and résumé together in a single page built with HTML, CSS, and JavaScript.
+I build web and desktop apps that adapt to changing conditions, from a study plan that adjusts to your pace to keyboard lighting that follows the colors on your screen.
 
 ## Tech stack
 
-| Area | Technologies |
+<p align="center"><img width="640" src="https://skillicons.dev/icons?i=ts,js,java,python,react,html,css,tailwind,vite,spring,flask,mysql,electron" alt="TypeScript, JavaScript, Java, Python, React, HTML, CSS, Tailwind CSS, Vite, Spring, Flask, MySQL and Electron"></p>
+
+## Featured projects
+
+| Project | What it does |
 | --- | --- |
-| Languages | TypeScript, JavaScript, Java, Python, SQL |
-| Web development | React, HTML, CSS, Tailwind CSS, Vite |
-| Backend and data | Spring Boot, Flask, MySQL, NumPy |
-| Desktop and graphics | Electron, DXcam, Win32 |
-| Maps and routing | MapLibre GL JS, OSRM, GeoJSON |
+| **[DSA Quest](https://github.com/Ehtesham-27/DSA-QUEST)** | Turns 403 coding problems into daily missions, adaptive study plans and one-on-one coding battles.<br><sub>React · TypeScript · Spring Boot · MySQL</sub> |
+| **[ResQnet Map Engine](https://github.com/Ehtesham-27/ResQnet-Map---Engine)** | Tests how road closures affect emergency routes on real street networks in a standalone prototype.<br><sub>MapLibre GL JS · OSRM · GeoJSON · React</sub> |
+| **[SyncRGB Ambient Light](https://github.com/Ehtesham-27/SyncRGB-Ambient-Light)** | Syncs ASUS TUF keyboard lighting with music or screen colors while filtering out dark borders.<br><sub>Electron · Python · Flask · NumPy · DXcam</sub> |
+| **[Personal Portfolio](https://github.com/Ehtesham-27/portfolio)** | Brings my work and résumé together on a single page.<br><sub>HTML · CSS · JavaScript</sub> |
+
+## GitHub activity
+
+<p align="center">
+  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ehtesham-27&theme=tokyonight" alt="GitHub statistics">
+  <img width="52%" src="https://streak-stats.demolab.com?user=Ehtesham-27&theme=tokyonight&hide_border=true" alt="Total contributions, current streak and longest streak">
+</p>
